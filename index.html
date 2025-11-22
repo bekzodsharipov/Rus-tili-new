@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rus tili</title>
+  <style>
+* { padding: 0; margin: 0; box-sizing: border-box; } body { font-family: sans-serif; position: relative; min-height: 100vh; } .mobile-event-header { padding: 0 10px; } .mobile-event-container { max-width: 490px; width: 100%; padding: 21.5px 66px; display: flex; align-items: center; margin: 0 auto 29px; justify-content: space-between; border-style: solid; border-top: 0; border-radius: 4px 4px 20px 20px; box-shadow: 0px 3px 4.6px 0px #00000017; border-color: #F87500; } .mobile-event-card { display: flex; align-items: center; gap: 8px; } .mobile-event-date { font-family: Montserrat, sans-serif; font-size: 20px; font-weight: 500; line-height: 100%; } .mobile-event-time { font-family: Montserrat, sans-serif; font-size: 24px; font-weight: 700; line-height: 100%; color: #FF6000; } .mobile-main-content { text-align: center; } .mobile-content-wrapper { width: 100%; padding: 0 10px; } .mobile-main-title { font-family: Inter, sans-serif; font-weight: 800; line-height: 110%; font-size: clamp(29px, 6vw, 42px); max-width: 439px; margin: 0 auto 23px; span { color: #FF6000; } } .mobile-main-text { font-weight: 400; font-size: 14px; line-height: 100%; text-align: center; margin-bottom: 8px; span { color: #2E9455; } } .mobile-content-img { display: flex; flex-direction: column; position: relative; max-width: 425px; margin-left: auto; margin-right: auto; } .mobile-hero-image { display: inline-flex; max-width: 425px; object-fit: contain; height: 326px; width: 100%; margin: 0 auto; position: relative; z-index: 1; margin-bottom: 0px; } .mobile-cta-button { font-family: Poppins, sans-serif; min-height: 61px; padding: 18px 27px; background: linear-gradient(90deg, #FF3F00 0%, #FF8B23 100%); box-shadow: 0px 5px 0px 0px #CA4C00; font-size: 24px; line-height: 100%; font-weight: 700; text-transform: uppercase; border: none; max-width: 409px; color: white; margin-left: auto; margin-right: auto; border-radius: 50px; margin-bottom: 15px; cursor: pointer; z-index: 2; width: 100%; display: flex; align-items: center; gap: 21px; justify-content: center; img { margin-right: -25px; } } .mobile-main-content { padding-bottom: 15px; } .mobile-hero-shadow { position: absolute; width: 176px; height: 180px; transform: translate(-50%, -50%); left: 49%; top: 38%; background: #795B43; filter: blur(100px); border-radius: 50%; z-index: 0; } .mobile-text { font-size: 14px; line-height: 23px; font-weight: 400; font-family: Poppins, sans-serif; color: black; text-align: center; } .blur-up { filter: blur(10px); transition: filter 0.4s ease-out; } .hero__right_info__box { max-width: 313px; padding: 10px 31px 13px 13px; padding-left: 30px; padding-right: 31px; position: relative; z-index: 10; width: 100%; margin-top: -110px; border-radius: 24px; margin-bottom: 9px; color: white; background-color: rgba(0, 0, 0, .1); backdrop-filter: blur(12px); border: 3px solid rgba(0, 0, 0, .1); bottom: 1px; } .hero__right_list { text-align: start; } .hero__right_infobox-title { font-size: 18px; line-height: 20px; margin-bottom: 6.5px; } .hero__registerBtn { padding: 23px 20px; border-radius: 15px; margin-bottom: 12px; font-size: 18px; max-width: 307px; margin-left: auto; margin-right: auto; } .mobile-content-box { margin: 0 auto; display: flex; align-items: center; justify-content: center; } body { font-family: Poppins, sans-serif; } .timer__info { padding: 11px 19px; border: 1px solid #F87500; max-width: 340px; width: 100%; border-radius: 20px; margin: 0 auto; margin-bottom: 29px; margin-top: 33px; } .timer__title { font-family: Inter, sans-serif; font-weight: 700; font-size: 16px; line-height: 100%; text-align: center; margin-bottom: 7px; } .timer__box { margin-left: auto; margin-right: auto; display: flex; align-items: center; justify-content: center; font-size: 30px; line-height: 100%; font-weight: 700; font-family: Inter, sans-serif; } .desc__btn { width: 100%; } .gliter__bg { position: absolute; top: -50px; left: -20px; z-index: 30; display: block; } .bonus_sec-title { margin-bottom: 5px; } .hero { padding-bottom: 0; } .desc__btn { width: 100%; display: flex; flex-direction: column; align-items: center; } .hero__registerBtn { display: flex; align-items: center; justify-content: center; max-width: 430px; width: 100%; background-color: #9b1121; border-radius: 30px; font-weight: 700; font-size: 18px; line-height: 23.25px; color: #fff; text-align: center; padding: 37px 20px; margin-bottom: 12px; border: none; cursor: pointer; } .description { padding-bottom: 30px; } .description__container { max-width: 490px; margin-left: auto; margin-right: auto; padding-left: 10px; padding-right: 10px; } .description__title { font-family: "Bebas Neue", sans-serif; font-weight: 700; font-size: 32px; line-height: 100%; text-align: center; margin-bottom: 15px; } .description__row { max-width: 394px; width: 100%; display: flex; flex-direction: column; margin: 0 auto 20px; gap: 10px; } .description__col { border-radius: 20px; border: 1px solid #C34A01; display: flex; align-items: center; gap: 10px; font-family: Poppins, sans-serif; font-weight: 400; font-size: 18px; line-height: 125%; } .description__col>p>span { font-weight: 600; } .description__col>img { background-color: #FEA672; opacity: 1; padding: 15px 30px 15px 30px; border-top-left-radius: 19px; border-bottom-right-radius: 20px; border-bottom-left-radius: 19px; width: 120px; height: 91px; } .hero__registerBtn { padding: 18px 15px; font-size: 17px; border-radius: 15px; max-width: 307px; } @media (max-width: 500px) { .mobile-hero-image { margin-bottom: -30px; } .mobile-cta-button { font-size: 22px; padding: 10px; line-height: 100%; display: flex; margin-left: auto; margin-right: auto; } .mobile-text { font-size: 10.4px; } .description__col { font-size: 16px; } .description__col>img { width: 90px; height: 70px; padding: 10px 20px; } .timer__info { margin-top: 10px; } .mobile-event-container { padding: 21.5px 30px; } .mobile-main-title { font-size: 31px; margin-bottom: 0; } } @media (min-width: 570px) { .mobile-cta-button { width: 100%; margin: 0 auto 11px; } .mobile-masterclass-info { max-width: 400px; width: 100%; margin: 0 auto; } } @media(max-width:351px) { .description__col { font-size: 14px; } .description__col>br { display: none; } .description__col>img { width: 85px; height: 65px; padding: 10px 20px; } .mobile-main-title { font-size: 28px; } .mobile-hero-image { margin-bottom: -50px; } .mobile-event-date { font-size: 15px; } .mobile-event-container { margin-bottom: 10px; gap: 5px; } .mobile-cta-button { font-size: 20px; padding: 10px 20px 10px 10px; line-height: 100%; img { width: 45px; height: 45px; } } .timer__title { font-size: 17px; } }
+  </style>
+  <link rel="stylesheet" href="./css/modal.css" media="print" onload="this.media='all'" />
+  <noscript>
+    <link rel="stylesheet" href="./css/modal.css" />
+  </noscript>
+  <link rel="preload" as="image" href="/img/speaker.avif" type="image/avif">
+</head>
+
+<body>
+  <div class="mobile-event-header">
+    <div class="mobile-event-container">
+      <div class="mobile-event-card">
+        <img src="./img/calendar.svg" style="margin-top: -5px;" alt="calendar icons" width="24" height="24"
+          loading="lazy" decoding="async">
+        <p class="mobile-event-date">4-5-6-Dekabr</p>
+      </div>
+      <p class="mobile-event-time">20:00</p>
+    </div>
+  </div>
+  <section class="mobile-main-content">
+    <div class="mobile-content-wrapper">
+      <h1 class="mobile-main-title">Rus tilida <span>0 dan</span> <br> ravon gapirishgacha
+      </h1>
+
+      <div class="mobile-content-img">
+        <img src="./img/speaker.avif" alt="Speaker" decoding="async" loading="lazy" class="mobile-hero-image"
+          width="425" height="326">
+      </div>
+
+      <div class="mobile-content-box">
+        <button class="mobile-cta-button registerBtn">
+          bepul qatnashish
+          <img src="./img/arrow-right.svg" loading="lazy" decoding="async" alt="arrow-right">
+        </button>
+      </div>
+
+      <div class="timer__info">
+        <h3 class="timer__title">Ro’yxatdan o’tish uchun qolgan vaqt:</h3>
+        <div class="timer__box">02:00</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="description">
+    <div class="description__container">
+      <h3 class="description__title">Vebinarda siz:</h3>
+      <ul class="description__row">
+        <li class="description__col">
+          <img src="./img/decision.avif" loading="lazy" decoding="async" alt="decision icons">
+          <p>
+            Birinchi darsdanoq <span>rus tilida gaplasha</span> olasiz 
+          </p>
+        </li>
+        <li class="description__col">
+          <img src="./img/branding.avif" loading="lazy" decoding="async" alt="branding icons">
+          <p>
+            <span>0 dan</span> qisqa vaqtda rus tilida erkin suhbatlasha olish strukturasini qo’lga kiritasiz
+          </p>
+        </li>
+        <li class="description__col">
+          <img src="./img/target.avif" loading="lazy" decoding="async" alt="target icons">
+          <p>
+            <span>Grammatikani</span> bittada tushunishni va <span>to'g'ri ishlatishni</span> o'rganasiz 
+          </p>
+        </li>
+      </ul>
+      <button class="mobile-cta-button registerBtn">
+        bepul qatnashish
+        <img src="./img/arrow-right.svg" loading="lazy" decoding="async" alt="arrow-right">
+      </button>
+    </div>
+  </section>
+
+
+
+  <!-- Modal -->
+  <div id="registrationModal" class="homeModal" style="display: none">
+    <div class="homeModalOverlay"></div>
+    <div class="homeFormContainer">
+      <button class="closeButton" id="closeModalBtn">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 12 12" fill="none">
+          <path d="M1 11L11 1M1 1.00001L11 11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+        </svg>
+      </button>
+      <div class="homeFormTop">
+        <h1 class="homeFormTopTitle">
+          MASTERKLASSGA <br />
+          RO'YXATDAN O'TISH
+        </h1>
+      </div>
+      <form id="registrationForm" name="contact-form">
+        <div class="HomeFormRow">
+          <label class="HomeFormRowLabel" for="phone">Telefon raqamingiz:</label>
+          <div class="phone-input-container">
+            <div class="country-selector">
+              <div class="selected-country" id="selectedCountry">
+                <span id="selectedCountryCode">+998</span>
+                <svg id="dropdownIcon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                  fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </div>
+              <div class="country-dropdown" id="countryDropdown" style="display: none"></div>
+            </div>
+            <input class="HomeFormRowInput" type="tel" id="phone" name="phone" placeholder="88 888 88 88"
+              autocomplete="tel" />
+          </div>
+          <p class="homeFormErrorText" id="phoneError" style="display: none">
+            ❌ Telefon raqam mos emas!
+          </p>
+        </div>
+        <button type="submit" class="HomeFormBtn" id="submitBtn">
+          ro’yxatdan o’tish </button>
+      </form>
+    </div>
+  </div>
+
+
+  <script defer src="./js/app.js"></script>
+</body>
+
+</html>
